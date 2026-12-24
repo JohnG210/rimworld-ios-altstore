@@ -12,12 +12,22 @@
       "name": "RimWorld iOS (unofficial)",
       "bundleIdentifier": "com.samilry.port17",
       "developerName": "Unofficial fork of Port17 (original by samilry / Kamisorara)",
-      "subtitle": "Unofficial port for owners of RimWorld 1.7",
+      "subtitle": "Unofficial iOS port, iPhone Duo build 18 (own RimWorld copy required)",
       "localizedDescription": "Unofficial RimWorld 1.7 port for iPhone, focused on foldable iPhones (live fold/unfold), with Steam Workshop, Steam Cloud saves (download, upload, opt-in two-way sync with conflict prompts and backups) and touch controls.\n\nYOU MUST OWN RIMWORLD ON STEAM: the app contains no game files; import your own copy with Import game. Every launch needs a JIT session through StikDebug (script included in the app).\n\nUnofficial fork of Port17 by samilry (github.com/Kamisorara/rimworld-ios-port), MIT. Not affiliated with Ludeon Studios or Valve; RimWorld is a trademark of Ludeon Studios.",
       "iconURL": "https://johng210.github.io/rimworld-ios-altstore/icon.png",
       "tintColor": "C2803B",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "0.4.68",
+          "buildVersion": "18",
+          "date": "2026-12-24T21:06:51Z",
+          "localizedDescription": "Build 18: renamed to RimWorld iOS (unofficial) (home screen: RimWorld) with a new original planet icon. Files app folder is now called RimWorld. Same features as build 17.",
+          "downloadURL": "https://github.com/JohnG210/rimworld-ios-altstore/releases/download/b18/RimWorld-0.4.68-b18-duo.ipa",
+          "size": 74291379,
+          "sha256": "024f47f3bdab5be7ec35fd515ec8557a825da1cb37f377523a1125c893013f5a",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.4.68",
           "buildVersion": "17",
