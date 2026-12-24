@@ -1,4 +1,4 @@
-# Port17 Duo — AltStore source
+# RimWorld iOS (unofficial) — AltStore source
 
 Add this source in AltStore / SideStore:
 
@@ -8,7 +8,7 @@ Builds are attached to this repository's [Releases](https://github.com/JohnG210/
 
 ## What this is
 
-Port17 Duo is an unofficial RimWorld 1.7 port for iPhone (focused on foldable iPhones), a fork of **[Port17](https://github.com/Kamisorara/rimworld-ios-port) by samilry (Kamisorara)** — thank you to the original author for the project this builds on.
+RimWorld iOS (unofficial) is an unofficial RimWorld 1.7 port for iPhone (focused on foldable iPhones), a fork of **[Port17](https://github.com/Kamisorara/rimworld-ios-port) by samilry (Kamisorara)** — thank you to the original author for the project this builds on.
 
 - **You must own RimWorld on Steam.** The app contains no game code, data, art or audio; it runs only files you copy from your own installation.
 - Every launch needs a JIT session through StikDebug (the script ships in the app).
@@ -16,4 +16,4 @@ Port17 Duo is an unofficial RimWorld 1.7 port for iPhone (focused on foldable iP
 
 ## License
 
-The app is MIT-licensed (original Port17 code and this fork's code); bundled third-party components keep their own licenses (notices inside the app). The icon is original artwork.
+The app is MIT-licensed (original Port17 code and this fork's code); bundled third-party components keep their own licenses (notices inside the app). The icon is original artwork (not RimWorld art).
