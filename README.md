@@ -16,4 +16,4 @@ RimWorld iOS (unofficial) is an unofficial RimWorld 1.7 port for iPhone (focused
 
 ## License
 
-The app is MIT-licensed (original Port17 code and this fork's code); bundled third-party components keep their own licenses (notices inside the app). The icon is original artwork (not RimWorld art).
+The app is MIT-licensed (original Port17 code and this fork's code); bundled third-party components keep their own licenses (notices inside the app). The icon is RimWorld key art © Ludeon Studios, Inc. (not MIT-licensed).
